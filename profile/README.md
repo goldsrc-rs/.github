@@ -28,14 +28,16 @@
 
 ## Ecosystem Repositories
 
-| Repository | Status | Description | Audience |
-| :--- | :---: | :--- | :--- |
-| [**`goldsrc`**](https://github.com/goldsrc-rs/goldsrc) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | Official facade meta-crate (`use goldsrc::prelude::*;`), Developer CLI (`grs`), and architectural standards hub. | Plugin Authors & Integrators |
-| [**`goldsrc-runtime`**](https://github.com/goldsrc-rs/goldsrc-runtime) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | High-performance host engine, Metamod & Standalone C-ABI backends, and Wasmtime Component Model runtime. | Server Administrators & DevOps |
-| [**`goldsrc-sdk`**](https://github.com/goldsrc-rs/goldsrc-sdk) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | Pure guest SDK, procedural macros (`#[plugin]`, `#[command]`), SPI contracts, and raw engine FFI bindings. | Plugin Developers |
-| [**`goldsrc-plugins-standard`**](https://github.com/goldsrc-rs/goldsrc-plugins-standard) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | Standard production suite of WASM plugins: `administration`, `chat_director`, `map_manager`, `menu_frontend`, `moderation`, `privileges`. | Server Administrators |
-| [**`goldsrc-template-plugin-rust`**](https://github.com/goldsrc-rs/goldsrc-template-plugin-rust) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | Canonical template repository for scaffolding new plugins with `cargo generate`. | Plugin Developers |
-| [**`goldsrc-sdk-cstrike`**](https://github.com/goldsrc-rs/goldsrc-sdk-cstrike) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | Counter-Strike 1.6 domain models: weapons, economy, round lifecycle, defuse/bomb typestates, and ReGameDLL hooks. | Game Mode Developers |
+| Pillar | Repository | Status | Description | Audience |
+| :--- | :--- | :---: | :--- | :--- |
+| **Engine** | [**`goldsrc-engine`**](https://github.com/goldsrc-rs/goldsrc-engine) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | **GoldSrc.rs — Engine**: clean-room, zero-Bevy, deterministic Rust 2024 engine, `pm_shared` physics, BSP30/MDL/WAD codecs, VFS, netcode, and `abi-barrier` C-ABI FFI. | Engine & Systems Developers |
+| **Hub & Games** | [**`goldsrc-hub`**](https://github.com/goldsrc-rs/goldsrc-hub) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | **GoldSrc.rs — Hub**: desktop client hub, authoritative CS 1.6 server, additive HUD, VGUI2, manifests, and game implementations. | Players & Game Developers |
+| **Modding** | [**`goldsrc`**](https://github.com/goldsrc-rs/goldsrc) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | **GoldSrc.rs — Modding**: official facade meta-crate (`use goldsrc::prelude::*;`), Developer CLI (`grs`), and architectural standards hub. | Plugin Authors & Integrators |
+| **Modding** | [**`goldsrc-runtime`**](https://github.com/goldsrc-rs/goldsrc-runtime) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | High-performance host engine, Metamod & Standalone C-ABI backends, and Wasmtime Component Model runtime. | Server Administrators & DevOps |
+| **Modding** | [**`goldsrc-sdk`**](https://github.com/goldsrc-rs/goldsrc-sdk) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | Pure guest SDK, procedural macros (`#[plugin]`, `#[command]`), SPI contracts, and raw engine FFI bindings. | Plugin Developers |
+| **Modding** | [**`goldsrc-plugins-standard`**](https://github.com/goldsrc-rs/goldsrc-plugins-standard) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | Standard production suite of WASM plugins: `administration`, `chat_director`, `map_manager`, `menu_frontend`, `moderation`, `privileges`. | Server Administrators |
+| **Modding** | [**`goldsrc-template-plugin-rust`**](https://github.com/goldsrc-rs/goldsrc-template-plugin-rust) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | Canonical template repository for scaffolding new plugins with `cargo generate`. | Plugin Developers |
+| **Modding** | [**`goldsrc-sdk-cstrike`**](https://github.com/goldsrc-rs/goldsrc-sdk-cstrike) | ![Active](https://img.shields.io/badge/status-active-brightgreen) | Counter-Strike 1.6 domain models: weapons, economy, round lifecycle, defuse/bomb typestates, and ReGameDLL hooks. | Game Mode Developers |
 
 ---
 
